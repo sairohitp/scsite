@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/scsite",
+  "branch": "main",
+  "title": "Solution Challenge 2023 Site",
+  "description": "Event site for the Google Developer Student Clubs Solution Challenge 2023, built in React.",
+  "accent": "#c2255c",
+  "app": "https://sairohitp.github.io/scsite/"
+}
